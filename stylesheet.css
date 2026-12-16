@@ -32,3 +32,15 @@ p{
 .bigtitel{
     font-size: 120px;
 }
+
+.verleden{
+    background: linear-gradient(#36363647), url("fotos/bg-foto-text.jpg") no-repeat center;
+    background-size: cover;
+    padding: 10px;
+}
+
+.toekomst{
+    background: linear-gradient(#65656566), url("fotos/bg-foto-text-toekomst.jpg") no-repeat center;
+    background-size: cover;
+    padding: 10px;
+}
